@@ -196,6 +196,13 @@ config TARGET_SAMA5D2_XPLAINED
 	select SAMA5D2
 	select SUPPORT_SPL
 
+config TARGET_RBA5D2X
+	bool "Rugged Board A5D2X"
+	select SAMA5D2
+	select BOARD_EARLY_INIT_F
+	select CPU_V7A
+	select ATMEL_SFR
+
 config TARGET_SAMA5D27_SOM1_EK
 	bool "SAMA5D27 SOM1 EK board"
 	select SAMA5D2
@@ -422,6 +429,7 @@ source "board/atmel/sama7d65eb/Kconfig"
 source "board/atmel/sama7d65_curiosity/Kconfig"
 source "board/atmel/sama5d2_ptc_ek/Kconfig"
 source "board/atmel/sama5d2_xplained/Kconfig"
+source "board/atmel/rba5d2x/Kconfig"
 source "board/atmel/sama5d27_som1_ek/Kconfig"
 source "board/atmel/sama5d27_wlsom1_ek/Kconfig"
 source "board/atmel/sama5d2_icp/Kconfig"
